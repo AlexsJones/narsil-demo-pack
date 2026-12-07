@@ -1,0 +1,447 @@
+{
+ "sites": [
+  {
+   "id": "ald1",
+   "city": "Alderby",
+   "stage": "prod",
+   "racks": [
+    {
+     "id": "r01",
+     "power_kw": 31.4,
+     "machines": [
+      {
+       "name": "ald1-r01-m01",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r01-m02",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r01-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r01-m04",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r02",
+     "power_kw": 13.4,
+     "machines": [
+      {
+       "name": "ald1-r02-m01",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "draining"
+      },
+      {
+       "name": "ald1-r02-m02",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r02-m03",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r02-m04",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "provisioning"
+      },
+      {
+       "name": "ald1-r02-m05",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r03",
+     "power_kw": 32.9,
+     "machines": [
+      {
+       "name": "ald1-r03-m01",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r03-m02",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r03-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r03-m04",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r03-m05",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r04",
+     "power_kw": 33.9,
+     "machines": [
+      {
+       "name": "ald1-r04-m01",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r04-m02",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald1-r04-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brk1",
+   "city": "Brackmoor",
+   "stage": "prod",
+   "racks": [
+    {
+     "id": "r01",
+     "power_kw": 15.2,
+     "machines": [
+      {
+       "name": "brk1-r01-m01",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r01-m02",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r01-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r02",
+     "power_kw": 29.4,
+     "machines": [
+      {
+       "name": "brk1-r02-m01",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r02-m02",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r02-m03",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r03",
+     "power_kw": 37.5,
+     "machines": [
+      {
+       "name": "brk1-r03-m01",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r03-m02",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "brk1-r03-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "draining"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cor2",
+   "city": "Corvale",
+   "stage": "prod",
+   "racks": [
+    {
+     "id": "r01",
+     "power_kw": 30.3,
+     "machines": [
+      {
+       "name": "cor2-r01-m01",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r01-m02",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r01-m03",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r01-m04",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r01-m05",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r02",
+     "power_kw": 36.7,
+     "machines": [
+      {
+       "name": "cor2-r02-m01",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "provisioning"
+      },
+      {
+       "name": "cor2-r02-m02",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "provisioning"
+      },
+      {
+       "name": "cor2-r02-m03",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r02-m04",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "cor2-r02-m05",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "failed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ald9",
+   "city": "Alderby",
+   "stage": "stg",
+   "racks": [
+    {
+     "id": "r01",
+     "power_kw": 6.0,
+     "machines": [
+      {
+       "name": "ald9-r01-m01",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r01-m02",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r01-m03",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r01-m04",
+       "role": "storage",
+       "cpus": "32",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r01-m05",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      }
+     ]
+    },
+    {
+     "id": "r02",
+     "power_kw": 22.4,
+     "machines": [
+      {
+       "name": "ald9-r02-m01",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r02-m02",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "ald9-r02-m03",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esk3",
+   "city": "Eskfield",
+   "stage": "stg",
+   "racks": [
+    {
+     "id": "r01",
+     "power_kw": 35.5,
+     "machines": [
+      {
+       "name": "esk3-r01-m01",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      },
+      {
+       "name": "esk3-r01-m02",
+       "role": "control",
+       "cpus": "16",
+       "gpus": "-",
+       "state": "ready"
+      },
+      {
+       "name": "esk3-r01-m03",
+       "role": "gpu-train",
+       "cpus": "64",
+       "gpus": "8x H200",
+       "state": "ready"
+      },
+      {
+       "name": "esk3-r01-m04",
+       "role": "gpu-serve",
+       "cpus": "48",
+       "gpus": "4x L40S",
+       "state": "ready"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

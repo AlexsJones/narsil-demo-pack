@@ -1,0 +1,29 @@
+# A narsil pack: https://github.com/AlexsJones/narsil/blob/main/docs/packs.md
+name = "demo"
+description = "A made-up inventory: sites, their racks, and the machines in them"
+requires = "0.22"
+
+# One MCP server, started from the pack's own directory. narsil knows it as
+# demo-inv, and its tools reach the agent as mcp__demo-inv__*.
+[mcp.servers.inv]
+command = "python3"
+args = ["${PACK}/server.py"]
+
+# Slash commands. Each calls one tool and draws what it returns in a window.
+[[commands]]
+name = "/sites"
+args = "[stage]"
+does = "the demo sites, in one stage (stg, prod) or all"
+tool = "list_sites"
+input = { stage = "$1" }
+
+[[commands]]
+name = "/site"
+args = "<id>"
+does = "one demo site's racks"
+tool = "get_site"
+input = { id = "$1" }
+
+# Read into every session's instructions, so the agent knows the words.
+[context]
+files = ["context/demo.md"]
